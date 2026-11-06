@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Trained models (~2 GB total) ---
+# Too large for git. Attach the three best_model.zip files to a GitHub
+# Release instead, or regenerate them with the commands in README.md.
+models/
+
+# --- TensorBoard event files (~38 MB) ---
+# The monitor CSVs and evaluations.npz under logs/ ARE tracked (only ~1.8 MB):
+# summarize_eval.py and count_experience.py read them, so the reported
+# learning curves and step counts stay reproducible without retraining.
+logs/**/tb_*/
+logs/**/tb_*
+
+# --- Recordings (~280 MB) and screen captures ---
+videos/
+
+# --- Arcade Learning Environment ROM cache ---
+data/
+
+# --- Course submission build artefacts ---
+submission/
+*.zip
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Not for the public repo ---
+report_draft_*.md
+debug_lives.py
+package_submission.py
+graphify-out/
+release/
